@@ -2,7 +2,7 @@
 
 namespace App\Filament\Resources\InventoryManagementResource\Pages;
 
-use App\Filament\Resources\InventoryManagementResource;
+use App\Filament\Resources\InventoryManagementResource\InventoryManagementResource;
 use Filament\Actions;
 use Filament\Resources\Pages\ListRecords;
 use Illuminate\Database\Query\Builder;

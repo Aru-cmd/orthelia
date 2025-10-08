@@ -2,7 +2,7 @@
 
 namespace App\Filament\Resources\ProductResource\Pages;
 
-use App\Filament\Resources\ProductResource;
+use App\Filament\Resources\ProductResource\ProductResource;
 use App\Models\Product;
 use Filament\Actions;
 use Filament\Resources\Pages\ListRecords;

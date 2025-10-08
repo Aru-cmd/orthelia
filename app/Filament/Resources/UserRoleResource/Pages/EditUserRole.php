@@ -2,7 +2,7 @@
 
 namespace App\Filament\Resources\UserRoleResource\Pages;
 
-use App\Filament\Resources\UserRoleResource;
+use App\Filament\Resources\UserRoleResource\UserRoleResource;
 use Filament\Actions;
 use Filament\Resources\Pages\EditRecord;
 

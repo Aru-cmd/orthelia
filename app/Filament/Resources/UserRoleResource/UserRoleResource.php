@@ -1,10 +1,10 @@
 <?php
 
-namespace App\Filament\Resources;
+namespace App\Filament\Resources\UserRoleResource;
 
-use App\Filament\Resources\CashReportsResource\Pages;
-use App\Filament\Resources\CashReportsResource\RelationManagers;
-use App\Models\CashReports;
+use App\Filament\Resources\UserRoleResource\Pages;
+use App\Filament\Resources\UserRoleResource\RelationManagers;
+use App\Models\UserRole;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
@@ -13,12 +13,13 @@ use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\SoftDeletingScope;
 
-class CashReportsResource extends Resource
+class UserRoleResource extends Resource
 {
-    protected static ?string $model = CashReports::class;
+    protected static ?string $model = UserRole::class;
 
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
-    protected static ?string $navigationGroup = "Cash Management";
+
+    protected static ?string $navigationGroup = "User Management";
 
     public static function form(Form $form): Form
     {
@@ -57,9 +58,9 @@ class CashReportsResource extends Resource
     public static function getPages(): array
     {
         return [
-            'index' => Pages\ListCashReports::route('/'),
-            'create' => Pages\CreateCashReports::route('/create'),
-            'edit' => Pages\EditCashReports::route('/{record}/edit'),
+            'index' => Pages\ListUserRoles::route('/'),
+            'create' => Pages\CreateUserRole::route('/create'),
+            'edit' => Pages\EditUserRole::route('/{record}/edit'),
         ];
     }
 }

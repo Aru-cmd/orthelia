@@ -2,7 +2,7 @@
 
 namespace App\Filament\Resources\VoucherResource\Pages;
 
-use App\Filament\Resources\VoucherResource;
+use App\Filament\Resources\VoucherResource\VoucherResource;
 use Filament\Actions;
 use Filament\Resources\Pages\CreateRecord;
 

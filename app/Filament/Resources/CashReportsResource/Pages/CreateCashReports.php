@@ -2,7 +2,7 @@
 
 namespace App\Filament\Resources\CashReportsResource\Pages;
 
-use App\Filament\Resources\CashReportsResource;
+use App\Filament\Resources\CashReportsResource\CashReportsResource;
 use Filament\Actions;
 use Filament\Resources\Pages\CreateRecord;
 
